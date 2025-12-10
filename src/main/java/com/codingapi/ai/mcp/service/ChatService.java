@@ -1,7 +1,6 @@
 package com.codingapi.ai.mcp.service;
 
 import com.codingapi.ai.mcp.tools.ToolProvider;
-import lombok.AllArgsConstructor;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.model.ChatModel;
 import org.springframework.ai.chat.model.ChatResponse;
@@ -35,6 +34,7 @@ public class ChatService {
     }
 
     public String call(String question) {
+        System.out.println("question:" + question);
         Prompt prompt = new Prompt(question,
                 OllamaChatOptions.builder()
                         .model("qwen3")
@@ -48,7 +48,6 @@ public class ChatService {
 
         String thinking = chatResponse.getResult().getMetadata().get("thinking");
         String answer = chatResponse.getResult().getOutput().getText();
-        System.out.println("question:" + question);
         System.out.println("thinking:" + thinking);
         System.out.println("answer:" + answer);
         return answer;

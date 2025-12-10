@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.codingapi.ai</groupId>
-	<artifactId>mcp-chart</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name>mcp-chart</name>
+	<artifactId>springboot-mcp-chart</artifactId>
+	<version>0.0.1</version>
+	<name>springboot-mcp-chart</name>
 	<description>Demo project for Spring Boot</description>
 
 	<properties>
