@@ -3,14 +3,6 @@
 rm -rf server
 mkdir -p server
 
-cd ../web
-pnpm i
-pnpm run build
-
-rm -rf ../src/main/resources/static/
-mkdir -p ../src/main/resources/static/
-cp -r dist/* ../src/main/resources/static/
-
 cd ../
 mvn clean package -DskipTests
 
